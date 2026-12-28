@@ -1,0 +1,70 @@
+// Beginne mit dem hintergrund
+background("#0b1116");
+noStroke();
+
+
+//erste Ebene (Iris) grüngrau färben
+fill("#536b6c");
+circle(50, 50, 32);
+
+//zweite ebene (Pupille) schwarz färben
+fill("#030407");
+circle(50, 50, 15);
+// Bildebene bestimmen
+// erst iris, dann Pupille
+
+
+//Iris Fasern
+repeat(i, 0, 240) {
+  let winkel = i * 1.5;
+  let innen = 19 + random(-1, 1);
+  let aussen = 30 + random(-1, 1);
+
+
+//Koordinaten der Endpunkte
+  let x1 = 50 + cos(winkel) * innen;
+  let y1 = 50 + sin(winkel) * innen;
+  let x2 = 50 + cos(winkel) * aussen;
+  let y2 = 50 + sin(winkel) * aussen;
+
+
+//Einfärbung der Fasern
+  strokeWidth(0.35);
+  stroke("#8ba6a0");
+  line(x1, y1, x2, y2);
+}
+
+
+
+// Irisfasern zweite Ebnene
+noStroke();
+
+repeat(i, 0, 180) {
+  let winkel = i * 2;
+  let innen = 19 + random(-2, 2);
+  let aussen = 30 + random(-2, 2);
+
+  let x1 = 50 + cos(winkel) * innen;
+  let y1 = 50 + sin(winkel) * innen;
+  let x2 = 50 + cos(winkel) * aussen;
+  let y2 = 50 + sin(winkel) * aussen;
+
+//Verschiedene Faser farben
+  strokeWidth(random(0.3, 1.2));
+  if (i % 4 == 0) {
+    stroke("#b2b58d");
+  } else if (i % 2 == 0) {
+    stroke("#8ba6a0");
+  } else {
+    stroke("#354e50");
+  }
+
+  line(x1, y1, x2, y2);
+}
+
+
+//Erstellt den dunklen Ring um die Pupille
+noFill();
+stroke("#352f29");
+strokeWidth(1.5);
+circle(50, 50, 17);

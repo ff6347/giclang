@@ -1,0 +1,112 @@
+//CC BY NC-SA 4.0 Maik Reinke
+background("#000000");
+//Zufallswerte
+randomSeed(42);
+// Mittelpunkt der Walnussschale = Start
+let cx = 50;
+let cy = 50;
+// Variablen zum Speichern von Punktpositionen
+let x1 = 0;
+let y1 = 0;
+let x2 = 0;
+let y2 = 0;
+// Variable für die Richtung einer Linie
+let angle = 0;
+// Variable für die Richtung eines kleinen Astes
+let branchAngle = 0;
+// Länge eines Astes
+let length = 0;
+// Abstand eines Punktes vom Mittelpunkt
+let radius = 0;
+// Position des Endpunkts einer Linie
+let endX = 0;
+let endY = 0;
+// TEIL 1: FLÄCHE INNERHALB DER KONTUR
+noStroke();
+fill("#F4EBDD");
+//Äußere Schleife verändert den Abstand vom Mittelpunkt.Dadurch wird die Fläche von innen nach außen aufgebaut.
+repeat(r, 1, 39, 0.5) {
+	// Die innere Schleife läuft in kleinen Winkelschritten um den Mittelpunkt.
+	repeat(i, 0, 360, 2) {
+		angle = i;
+		// Unregelmäßige Kontur wie bei der Nussoutline
+		let outerRadius = 39 + sin(angle * 5) * 1.5 + cos(angle * 9) * 0.8;
+		// Nur Punkte innerhalb der Außenkontur zeichnen
+		if (r < outerRadius) {
+			x1 = cx + cos(angle) * r;
+			y1 = cy + sin(angle) * r * 1.1;
+			// Kleine Ellipsen erzeugen eine zusammenhängende Füllung
+			ellipse(x1, y1, 1.2, 1.2);
+		}
+	}
+}
+// TEIL 2:AUSSENKONTUR
+noFill();
+stroke("#67452F");
+strokeWidth(0.8);
+repeat(i, 0, 360, 1) {
+	angle = i + random(-2, 2);
+	radius = 39 + sin(angle * 5) * 1.5 + cos(angle * 9) * 0.8;
+	//Erster Punkt der Konturlinie
+	x1 = cx + cos(angle) * radius;
+	y1 = cy + sin(angle) * radius * 1.1;
+	//Zweiter Punkt der Konturlinie, Zufall = Unebenheiten
+	x2 = cx + cos(angle + 2) * (radius + random(-1, 1));
+	y2 = cy + sin(angle + 2) * (radius + random(-1, 1)) * 1.1;
+	line(x1, y1, x2, y2);
+}
+// TEIL 3: Hauptadern der Walnussschale
+// Die Schleife läuft in 12-Grad-Schritten einmal um den Mittelpunkt. So entstehen Linien, die sternförmig nach außen zeigen.
+repeat(i, 0, 360, 12) {
+	// Jede Linie bekommt einen Winkel + Zufall
+	angle = i + random(-5, 5);
+	// Berechnet den Endpunkt der langen Linie.
+	// 43 bestimmt, wie weit sie vom Mittelpunkt reicht. COS Horizontal- Sin Vertikale Bewegung
+	x2 = cx + cos(angle) * 43;
+	y2 = cy + sin(angle) * 43;
+	// Hauptader vom Mittelpunkt nach außen.
+	line(cx, cy, x2, y2);
+	// TEIL 4: Kleine Äste an den Hauptadern
+	// Entlang jeder Hauptader = 8 Positionen
+	repeat(j, 1, 8) {
+		// Bestimmt Entfernung Verzweigung vom Mittelpunkt
+		// Zufall = unregelmäßige Abstände.
+		radius = j * 5 + random(-2, 2);
+		// Berechnet die Position, an der der Ast beginnt.
+		x1 = cx + cos(angle) * radius;
+		y1 = cy + sin(angle) * radius;
+		// Der kleine Ast bekommt eine seitliche Richtung. Der Winkel wird zufällig zwischen 45 und 135 Grad verändert.
+		branchAngle = angle + random(45, 135);
+		// zufällige Länge des Astes
+		length = random(4, 11);
+		// Berechnet, wo der kleine Ast endet.
+		endX = x1 + cos(branchAngle) * length;
+		endY = y1 + sin(branchAngle) * length;
+		// Zeichnet den kleinen Ast.
+		line(x1, y1, endX, endY);
+		// TEIL 5: Weitere Nebenäste
+		// Richtungsänderung des Astes
+		branchAngle = branchAngle + random(-35, 35);
+		// Berechnet den Endpunkt des Nebenastes.Die Länge ist jetzt nur noch zwischen 2 und 5.
+		x2 = endX + cos(branchAngle) * random(2, 5);
+		y2 = endY + sin(branchAngle) * random(2, 5);
+		// Zeichnet den kurzen Nebenast.
+		line(endX, endY, x2, y2);
+	}
+}
+// TEIL 6: Kleine Rillen in der Mitte
+// Diese Schleife erzeugt 24 kurze Linien rund um den Mittelpunkt.
+repeat(k, 0, 24) {
+	// Verteilt die Linien in verschiedene Richtungen. Der Zufall = Veränderung Winkel
+	angle = k * 15 + random(-8, 8);
+	// Jede Linie beginnt in einem zufälligen Abstand zwischen 2 und 12 vom Mittelpunkt.
+	radius = random(2, 12);
+	// Berechnet den Startpunkt der kleinen Rille.
+	x1 = cx + cos(angle) * radius;
+	y1 = cy + sin(angle) * radius;
+	// Berechnet den Endpunkt der Rille. Richtung und Länge werden zufällig verändert.
+	x2 = x1 + cos(angle + random(-40, 40)) * random(2, 6);
+	y2 = y1 + sin(angle + random(-40, 40)) * random(2, 6);
+	// Zeichnet die kurze Rille.
+	line(x1, y1, x2, y2);
+}

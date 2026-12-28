@@ -1,0 +1,66 @@
+//Polar Koordinaten
+//Code shows Venus Shells, found at Ètang de Berre, Marseille.
+//Based on a central point on the graphic box, two codes are executed in each case. The first arranges nearly semicircles radially around the point. This affects the spacing, color, and thickness of the lines. The individual semicircles are also composed of multiple lines to create a natural variation. The second code then draws the fan-shaped lines. Here, too, the spacing, density, and thickness of the individual “fans” vary. The colors are derived from a predefined spectrum. If the color white is selected in the second code, this results in yet different visual representations.
+
+//CC BY-NC-SA 4.0 Jannes Becker
+
+let f = 0.6;
+let Start = random(-40, 0);
+let End = random(140, 160);
+let mx = 70;
+let my = 15;
+let ex = 20;
+let ey = 25;
+let ringe = random(25, 35);
+let rad = 0.8;
+let a = 1.5;
+let s = 5;
+let ox = 1.8;
+let oy = 0.9;
+let radEnd = rad + a * ringe;
+
+//shell rings
+
+repeat(v, 0, ringe, 1) {
+	let t = v / ringe;
+	let px = mx + (ex - mx) * t;
+	let py = my + (ey - my) * t;
+	strokeWidth(random(0.2, 1));
+	let hue = random(15, 60);
+	stroke(60, 40, (hue + 30) % 360);
+	let zAlt = random(-f, f);
+	repeat(w, Start, End, s) {
+		let zNeu = random(-f, f);
+line(px + (rad + zAlt) * cos(w) * ox, py + (rad + zAlt) * sin(w) * oy, px + (rad + zNeu) * cos(w + s) * ox, py + (rad + zNeu) * sin(w + s) * oy);
+		zAlt = zNeu;
+	}
+	rad = rad + a;
+}
+
+//shell fan
+
+let sw = 6;
+let rad0 = 0.8;
+let fw = 1;
+
+repeat(w2, Start, End, sw) {
+	let wAlt2 = random(-fw, fw);
+	strokeWidth(random(0.5, 2));
+	//stroke("whitesmoke");
+	let hue2 = random(40, 60);
+	stroke(60, 40, (hue2 + 20) % 360);
+	repeat(v2, 0, ringe - 1, 1) {
+		let wNeu2 = random(-fw, fw);
+		let t1 = v2 / ringe;
+		let t2 = (v2 + 1) / ringe;
+		let r1 = rad0 + a * v2;
+		let r2 = rad0 + a * (v2 + 1);
+		let p1x = mx + (ex - mx) * t1;
+		let p1y = my + (ey - my) * t1;
+		let p2x = mx + (ex - mx) * t2;
+		let p2y = my + (ey - my) * t2;
+
+line(p1x + (r1) * cos(w2 + wAlt2) * ox, p1y + (r1) * sin(w2 + wAlt2) * oy, p2x + (r2) * cos(w2 + wNeu2) * ox, p2y + (r2) * sin(w2 + wNeu2) * oy);
+		wAlt2 = wNeu2;
+	}
+}

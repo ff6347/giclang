@@ -1,0 +1,15 @@
+//CC BY NC-SA 4.0 Mykyta Dryha
+background("#151515");
+fill("#F2EBDD");
+noStroke();
+let radius = 2;
+repeat(k, 0, 3) {
+	radius = 2;
+	repeat(i, 0, 400) {
+		let angle = i * 3 + k * 120;
+		let x = 50 + cos(angle) * radius;
+		let y = 50 + sin(angle) * radius;
+		circle(x, y, 0.3 + radius * 0.07);
+		radius = radius * 1.01;
+	}
+}

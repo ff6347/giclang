@@ -27,6 +27,8 @@ On the <mark>fifth day</mark> the final presentation was held infront of the gro
 
 - I am bad at math
 - small surface makes creative (e.g. rotate, honeycomb by Pauline)
+- I put a lot of effort into the Desktop IDE and we mostly used the browser version
+- I think no one used the built in agent since we did not look into signing up. Also it does not work with Claude.
 
 ## What to keep
 
@@ -50,14 +52,30 @@ thought we can get away with some pixelated style here.
 
 ## Results
 
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 1rem;">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: var(--s1);">
 
 ![a honeycomb](../../assets/images/honeycomb.png)
 ![a shell](../../assets/images/shell.png)
 ![a iris](../../assets/images/iris.png)
 ![a spiral](../../assets/images/spiral.png)
 ![a tree](../../assets/images/tree.png)
+![a walnut](../../assets/images/walnut.png)
 
 </div>
+import GicCode from "../../components/gic-code.astro";
 
-Links to the actual codes will be available soon.
+import sourceHoney from "../../assets/gic-code/results/honeycomb.gic?raw";
+import sourceShell from "../../assets/gic-code/results/shell.gic?raw";
+import sourceSpiral from "../../assets/gic-code/results/spiral.gic?raw";
+import sourceIris from "../../assets/gic-code/results/iris.gic?raw";
+import sourceTree from "../../assets/gic-code/results/tree.gic?raw";
+import sourceWalnut from "../../assets/gic-code/results/walnut.gic?raw";
+
+---
+
+<GicCode initialCode={sourceHoney} />
+<GicCode initialCode={sourceShell} />
+<GicCode initialCode={sourceSpiral} />
+<GicCode initialCode={sourceIris} />
+<GicCode initialCode={sourceTree} />
+<GicCode initialCode={sourceWalnut} />
