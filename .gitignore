@@ -158,4 +158,3 @@ apps/desktop/src-tauri/gen/
 apps/desktop/src-tauri/target/
 .envrc
 apps/blog/src/pages/feedback.mdx
-apps/blog/src/components/feedback/response-reader.astro
