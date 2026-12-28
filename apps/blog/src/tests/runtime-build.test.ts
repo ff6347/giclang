@@ -106,6 +106,11 @@ test(
 			await page.locator(".output").nth(1).textContent(),
 			"Line 1: <second>",
 		);
+		await page.reload();
+		assert.equal(
+			await page.getByLabel("GIC source").first().inputValue(),
+			'background("#ff0000"); print("first");',
+		);
 		await page
 			.getByLabel("GIC source")
 			.first()
@@ -118,6 +123,10 @@ test(
 				element.remove();
 				document.body.append(element);
 			});
+		assert.equal(
+			await page.getByLabel("GIC source").nth(1).inputValue(),
+			"repeat(i, 0, 1000000000) {}",
+		);
 		await page.getByLabel("GIC source").nth(1).fill('print("reconnected");');
 		await page.waitForFunction(
 			() =>

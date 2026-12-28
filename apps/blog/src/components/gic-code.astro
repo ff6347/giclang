@@ -10,6 +10,7 @@ const { initialCode } = Astro.props;
 	<canvas width="100" height="100"></canvas>
 	<textarea
 		name="code"
+		autocomplete="off"
 		class="source"
 		aria-label="GIC source"
 		spellcheck="false"
@@ -23,6 +24,7 @@ const { initialCode } = Astro.props;
 
 	class GicSketch extends HTMLElement {
 		private dispose: (() => void) | undefined;
+		private hasMounted = false;
 
 		connectedCallback() {
 			const input = this.querySelector("textarea")!;
@@ -31,8 +33,9 @@ const { initialCode } = Astro.props;
 				input,
 				diagnostics: this.querySelector<HTMLElement>(".diagnostics")!,
 				output: this.querySelector<HTMLElement>(".output")!,
-				initialCode: input.value,
+				initialCode: this.hasMounted ? input.value : input.defaultValue,
 			});
+			this.hasMounted = true;
 		}
 
 		disconnectedCallback() {
