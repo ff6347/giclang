@@ -1,0 +1,208 @@
+---
+// ABOUTME: Embeds one quantitative survey chart in Astro pages and MDX.
+// ABOUTME: Provides responsive controls and a readable aggregate table without JavaScript.
+
+import { feedbackCharts, type ChartId } from "./results.ts";
+
+interface Props {
+	chart: ChartId;
+}
+
+const chart = feedbackCharts.find((chart) => chart.id === Astro.props.chart);
+if (!chart) throw new Error(`Unknown feedback chart: ${Astro.props.chart}`);
+---
+
+<section id={`feedback-${chart.id}`}>
+	<h3>{chart.title}</h3>
+	<p class="question">{chart.question}</p>
+	<feedback-chart data-chart={JSON.stringify(chart)}>
+		<div
+			class="chart-scroll"
+			tabindex="0"
+			role="region"
+			aria-label={`${chart.title} plot; scroll horizontally on small screens`}
+		>
+			<div class="plot"></div>
+		</div>
+		<label class="controls" hidden>
+			<span aria-hidden="true">People</span>
+			<input
+				type="checkbox"
+				role="switch"
+				class="unit-switch"
+				aria-label={`Show percentages for ${chart.title}`}
+			/>
+			<span aria-hidden="true">Percentage</span>
+		</label>
+
+		{chart.description && <p>{chart.description}</p>}
+
+		<noscript>
+			<p>
+				Interactive charts need JavaScript. All counts are available in the
+				table below.
+			</p>
+		</noscript>
+	</feedback-chart>
+	<details>
+		<summary>Exact values and question wording</summary>
+		<div
+			class="table-scroll"
+			tabindex="0"
+			role="region"
+			aria-label={`${chart.title} data table`}
+		>
+			<table>
+				<caption>{chart.title}</caption>
+				<thead>
+					<tr>
+						<th scope="col">Question</th>
+						<th scope="col">Answer</th>
+						<th scope="col">People</th>
+						<th scope="col">Share</th>
+					</tr>
+				</thead>
+				<tbody>
+					{chart.items.map((item) => (
+						<tr>
+							<th scope="row">{item.question}</th>
+							<td>{item.answer}</td>
+							<td>{item.count}</td>
+							<td>
+								{chart.total
+									? ((100 * item.count) / chart.total).toFixed(1)
+									: "0.0"}
+								%
+							</td>
+						</tr>
+					))}
+				</tbody>
+			</table>
+		</div>
+	</details>
+</section>
+
+<script>
+	import { renderChart } from "./plot.ts";
+	import type { FeedbackChart } from "./model.ts";
+
+	class FeedbackChartElement extends HTMLElement {
+		private observer?: ResizeObserver;
+
+		connectedCallback() {
+			const chart: FeedbackChart = JSON.parse(this.dataset.chart!);
+			const toggle = this.querySelector<HTMLInputElement>(".unit-switch")!;
+			const plot = this.querySelector<HTMLElement>(".plot")!;
+			const controls = this.querySelector<HTMLElement>(".controls")!;
+			const render = () =>
+				plot.replaceChildren(
+					renderChart(chart, Math.max(600, this.clientWidth), toggle.checked),
+				);
+			toggle.onchange = render;
+			this.observer = new ResizeObserver(render);
+			this.observer.observe(this);
+			render();
+			controls.hidden = false;
+		}
+
+		disconnectedCallback() {
+			this.observer?.disconnect();
+		}
+	}
+
+	if (!customElements.get("feedback-chart")) {
+		customElements.define("feedback-chart", FeedbackChartElement);
+	}
+</script>
+
+<style>
+	section {
+		margin-block: var(--s3, 2rem);
+		padding-bottom: var(--s4);
+	}
+	.question {
+		margin-bottom: 0;
+	}
+
+	section > * {
+		padding-bottom: var(--s1);
+	}
+
+	feedback-chart {
+		display: block;
+		min-width: 0;
+	}
+
+	.controls:not([hidden]) {
+		display: flex;
+		align-items: center;
+		flex-wrap: wrap;
+		gap: var(--s2, 0.5rem);
+		cursor: pointer;
+	}
+
+	.unit-switch {
+		appearance: none;
+		align-items: center;
+		background: transparent;
+		border: 1px solid currentColor;
+		box-sizing: border-box;
+		color: inherit;
+		cursor: pointer;
+		display: inline-flex;
+		flex-shrink: 0;
+		height: 1.25rem;
+		margin: 0;
+		padding: 2px;
+		width: 2.5rem;
+	}
+
+	.unit-switch::before {
+		background: currentColor;
+		content: "";
+		height: 0.75rem;
+		width: 0.75rem;
+	}
+
+	.unit-switch:checked::before {
+		margin-left: auto;
+	}
+
+	.unit-switch:focus-visible {
+		outline: 2px solid currentColor;
+		outline-offset: 2px;
+	}
+
+	caption {
+		font-size: 0.875em;
+	}
+
+	.chart-scroll,
+	.table-scroll {
+		max-width: 100%;
+		overflow-x: auto;
+	}
+
+	.plot {
+		min-width: 600px;
+	}
+
+	table {
+		width: 100%;
+		border-collapse: collapse;
+		font-size: 0.875em;
+	}
+
+	th,
+	td {
+		padding: var(--s1);
+		border-bottom: 1px solid currentColor;
+		text-align: left;
+		vertical-align: top;
+	}
+
+	td:nth-last-child(-n + 2) {
+		text-align: right;
+		font-variant-numeric: tabular-nums;
+	}
+</style>

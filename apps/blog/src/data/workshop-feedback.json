@@ -1,0 +1,1430 @@
+{
+	"responseCount": 6,
+	"feedbackCharts": [
+		{
+			"id": "experience",
+			"title": "Programming experience before the workshop",
+			"question": "Before this workshop, how much programming experience did you have?",
+			"description": "",
+			"kind": "bars",
+			"total": 6,
+			"items": [
+				{
+					"question": "Before this workshop, how much programming experience did you have?",
+					"label": "Before this workshop, how much programming experience did you have?",
+					"answer": "None",
+					"column": "none",
+					"count": 5
+				},
+				{
+					"question": "Before this workshop, how much programming experience did you have?",
+					"label": "Before this workshop, how much programming experience did you have?",
+					"answer": "A little (tutorials, small exercises)",
+					"column": "little",
+					"count": 1
+				},
+				{
+					"question": "Before this workshop, how much programming experience did you have?",
+					"label": "Before this workshop, how much programming experience did you have?",
+					"answer": "Some (small projects of my own)",
+					"column": "some",
+					"count": 0
+				},
+				{
+					"question": "Before this workshop, how much programming experience did you have?",
+					"label": "Before this workshop, how much programming experience did you have?",
+					"answer": "Regular (often or professionally)",
+					"column": "regular",
+					"count": 0
+				},
+				{
+					"question": "Before this workshop, how much programming experience did you have?",
+					"label": "Before this workshop, how much programming experience did you have?",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 0
+				}
+			]
+		},
+		{
+			"id": "prior-ai",
+			"title": "AI coding experience before the workshop",
+			"question": "Before this workshop, had you used AI to generate code (\"vibecoding\")?",
+			"description": "",
+			"kind": "bars",
+			"total": 6,
+			"items": [
+				{
+					"question": "Before this workshop, had you used AI to generate code (\"vibecoding\")?",
+					"label": "Before this workshop, had you used AI to generate code (\"vibecoding\")?",
+					"answer": "Never",
+					"column": "never",
+					"count": 5
+				},
+				{
+					"question": "Before this workshop, had you used AI to generate code (\"vibecoding\")?",
+					"label": "Before this workshop, had you used AI to generate code (\"vibecoding\")?",
+					"answer": "Once or twice",
+					"column": "once",
+					"count": 1
+				},
+				{
+					"question": "Before this workshop, had you used AI to generate code (\"vibecoding\")?",
+					"label": "Before this workshop, had you used AI to generate code (\"vibecoding\")?",
+					"answer": "Occasionally",
+					"column": "occasionally",
+					"count": 0
+				},
+				{
+					"question": "Before this workshop, had you used AI to generate code (\"vibecoding\")?",
+					"label": "Before this workshop, had you used AI to generate code (\"vibecoding\")?",
+					"answer": "Regularly",
+					"column": "regularly",
+					"count": 0
+				},
+				{
+					"question": "Before this workshop, had you used AI to generate code (\"vibecoding\")?",
+					"label": "Before this workshop, had you used AI to generate code (\"vibecoding\")?",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 0
+				}
+			]
+		},
+		{
+			"id": "ai-attitude",
+			"title": "Attitude towards AI for learning programming",
+			"question": "How do you feel about using AI to learn programming now?",
+			"description": "",
+			"kind": "bars",
+			"total": 6,
+			"items": [
+				{
+					"question": "How do you feel about using AI to learn programming now?",
+					"label": "How do you feel about using AI to learn programming now?",
+					"answer": "Mostly sceptical",
+					"column": "mostly_sceptical",
+					"count": 0
+				},
+				{
+					"question": "How do you feel about using AI to learn programming now?",
+					"label": "How do you feel about using AI to learn programming now?",
+					"answer": "Somewhat sceptical",
+					"column": "somewhat_sceptical",
+					"count": 1
+				},
+				{
+					"question": "How do you feel about using AI to learn programming now?",
+					"label": "How do you feel about using AI to learn programming now?",
+					"answer": "Somewhat positive",
+					"column": "somewhat_positive",
+					"count": 4
+				},
+				{
+					"question": "How do you feel about using AI to learn programming now?",
+					"label": "How do you feel about using AI to learn programming now?",
+					"answer": "Mostly positive",
+					"column": "mostly_positive",
+					"count": 1
+				},
+				{
+					"question": "How do you feel about using AI to learn programming now?",
+					"label": "How do you feel about using AI to learn programming now?",
+					"answer": "No opinion",
+					"column": "no_opinion",
+					"count": 0
+				},
+				{
+					"question": "How do you feel about using AI to learn programming now?",
+					"label": "How do you feel about using AI to learn programming now?",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 0
+				}
+			]
+		},
+		{
+			"id": "confidence",
+			"title": "Confidence in programming concepts",
+			"question": "Now, at the end of the workshop, how confident are you that you could use each of these in your own sketch without help?",
+			"description": "",
+			"kind": "ratings",
+			"total": 6,
+			"items": [
+				{
+					"question": "Variables",
+					"label": "Variables",
+					"answer": "Not confident",
+					"column": "1",
+					"count": 0
+				},
+				{
+					"question": "Variables",
+					"label": "Variables",
+					"answer": "Slightly",
+					"column": "2",
+					"count": 0
+				},
+				{
+					"question": "Variables",
+					"label": "Variables",
+					"answer": "Fairly",
+					"column": "3",
+					"count": 2
+				},
+				{
+					"question": "Variables",
+					"label": "Variables",
+					"answer": "Very",
+					"column": "4",
+					"count": 3
+				},
+				{
+					"question": "Variables",
+					"label": "Variables",
+					"answer": "Not sure what this means",
+					"column": "0",
+					"count": 1
+				},
+				{
+					"question": "Variables",
+					"label": "Variables",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 0
+				},
+				{
+					"question": "Drawing and drawing state (fill, stroke, background)",
+					"label": "Drawing state",
+					"answer": "Not confident",
+					"column": "1",
+					"count": 0
+				},
+				{
+					"question": "Drawing and drawing state (fill, stroke, background)",
+					"label": "Drawing state",
+					"answer": "Slightly",
+					"column": "2",
+					"count": 0
+				},
+				{
+					"question": "Drawing and drawing state (fill, stroke, background)",
+					"label": "Drawing state",
+					"answer": "Fairly",
+					"column": "3",
+					"count": 0
+				},
+				{
+					"question": "Drawing and drawing state (fill, stroke, background)",
+					"label": "Drawing state",
+					"answer": "Very",
+					"column": "4",
+					"count": 6
+				},
+				{
+					"question": "Drawing and drawing state (fill, stroke, background)",
+					"label": "Drawing state",
+					"answer": "Not sure what this means",
+					"column": "0",
+					"count": 0
+				},
+				{
+					"question": "Drawing and drawing state (fill, stroke, background)",
+					"label": "Drawing state",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 0
+				},
+				{
+					"question": "Coordinates (100 × 100 canvas)",
+					"label": "Coordinates",
+					"answer": "Not confident",
+					"column": "1",
+					"count": 0
+				},
+				{
+					"question": "Coordinates (100 × 100 canvas)",
+					"label": "Coordinates",
+					"answer": "Slightly",
+					"column": "2",
+					"count": 1
+				},
+				{
+					"question": "Coordinates (100 × 100 canvas)",
+					"label": "Coordinates",
+					"answer": "Fairly",
+					"column": "3",
+					"count": 1
+				},
+				{
+					"question": "Coordinates (100 × 100 canvas)",
+					"label": "Coordinates",
+					"answer": "Very",
+					"column": "4",
+					"count": 3
+				},
+				{
+					"question": "Coordinates (100 × 100 canvas)",
+					"label": "Coordinates",
+					"answer": "Not sure what this means",
+					"column": "0",
+					"count": 1
+				},
+				{
+					"question": "Coordinates (100 × 100 canvas)",
+					"label": "Coordinates",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 0
+				},
+				{
+					"question": "Arithmetic and expressions",
+					"label": "Arithmetic",
+					"answer": "Not confident",
+					"column": "1",
+					"count": 0
+				},
+				{
+					"question": "Arithmetic and expressions",
+					"label": "Arithmetic",
+					"answer": "Slightly",
+					"column": "2",
+					"count": 1
+				},
+				{
+					"question": "Arithmetic and expressions",
+					"label": "Arithmetic",
+					"answer": "Fairly",
+					"column": "3",
+					"count": 3
+				},
+				{
+					"question": "Arithmetic and expressions",
+					"label": "Arithmetic",
+					"answer": "Very",
+					"column": "4",
+					"count": 0
+				},
+				{
+					"question": "Arithmetic and expressions",
+					"label": "Arithmetic",
+					"answer": "Not sure what this means",
+					"column": "0",
+					"count": 2
+				},
+				{
+					"question": "Arithmetic and expressions",
+					"label": "Arithmetic",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 0
+				},
+				{
+					"question": "Conditionals (`if`/`else`)",
+					"label": "Conditionals",
+					"answer": "Not confident",
+					"column": "1",
+					"count": 1
+				},
+				{
+					"question": "Conditionals (`if`/`else`)",
+					"label": "Conditionals",
+					"answer": "Slightly",
+					"column": "2",
+					"count": 2
+				},
+				{
+					"question": "Conditionals (`if`/`else`)",
+					"label": "Conditionals",
+					"answer": "Fairly",
+					"column": "3",
+					"count": 2
+				},
+				{
+					"question": "Conditionals (`if`/`else`)",
+					"label": "Conditionals",
+					"answer": "Very",
+					"column": "4",
+					"count": 1
+				},
+				{
+					"question": "Conditionals (`if`/`else`)",
+					"label": "Conditionals",
+					"answer": "Not sure what this means",
+					"column": "0",
+					"count": 0
+				},
+				{
+					"question": "Conditionals (`if`/`else`)",
+					"label": "Conditionals",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 0
+				},
+				{
+					"question": "Repetition (`repeat`, nested grids)",
+					"label": "Repetition",
+					"answer": "Not confident",
+					"column": "1",
+					"count": 0
+				},
+				{
+					"question": "Repetition (`repeat`, nested grids)",
+					"label": "Repetition",
+					"answer": "Slightly",
+					"column": "2",
+					"count": 1
+				},
+				{
+					"question": "Repetition (`repeat`, nested grids)",
+					"label": "Repetition",
+					"answer": "Fairly",
+					"column": "3",
+					"count": 4
+				},
+				{
+					"question": "Repetition (`repeat`, nested grids)",
+					"label": "Repetition",
+					"answer": "Very",
+					"column": "4",
+					"count": 1
+				},
+				{
+					"question": "Repetition (`repeat`, nested grids)",
+					"label": "Repetition",
+					"answer": "Not sure what this means",
+					"column": "0",
+					"count": 0
+				},
+				{
+					"question": "Repetition (`repeat`, nested grids)",
+					"label": "Repetition",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 0
+				},
+				{
+					"question": "Functions (`func`, return)",
+					"label": "Functions",
+					"answer": "Not confident",
+					"column": "1",
+					"count": 3
+				},
+				{
+					"question": "Functions (`func`, return)",
+					"label": "Functions",
+					"answer": "Slightly",
+					"column": "2",
+					"count": 0
+				},
+				{
+					"question": "Functions (`func`, return)",
+					"label": "Functions",
+					"answer": "Fairly",
+					"column": "3",
+					"count": 2
+				},
+				{
+					"question": "Functions (`func`, return)",
+					"label": "Functions",
+					"answer": "Very",
+					"column": "4",
+					"count": 1
+				},
+				{
+					"question": "Functions (`func`, return)",
+					"label": "Functions",
+					"answer": "Not sure what this means",
+					"column": "0",
+					"count": 0
+				},
+				{
+					"question": "Functions (`func`, return)",
+					"label": "Functions",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 0
+				},
+				{
+					"question": "Randomness and seeds",
+					"label": "Randomness",
+					"answer": "Not confident",
+					"column": "1",
+					"count": 1
+				},
+				{
+					"question": "Randomness and seeds",
+					"label": "Randomness",
+					"answer": "Slightly",
+					"column": "2",
+					"count": 0
+				},
+				{
+					"question": "Randomness and seeds",
+					"label": "Randomness",
+					"answer": "Fairly",
+					"column": "3",
+					"count": 2
+				},
+				{
+					"question": "Randomness and seeds",
+					"label": "Randomness",
+					"answer": "Very",
+					"column": "4",
+					"count": 3
+				},
+				{
+					"question": "Randomness and seeds",
+					"label": "Randomness",
+					"answer": "Not sure what this means",
+					"column": "0",
+					"count": 0
+				},
+				{
+					"question": "Randomness and seeds",
+					"label": "Randomness",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 0
+				},
+				{
+					"question": "Debugging (`print`, error messages)",
+					"label": "Debugging",
+					"answer": "Not confident",
+					"column": "1",
+					"count": 0
+				},
+				{
+					"question": "Debugging (`print`, error messages)",
+					"label": "Debugging",
+					"answer": "Slightly",
+					"column": "2",
+					"count": 1
+				},
+				{
+					"question": "Debugging (`print`, error messages)",
+					"label": "Debugging",
+					"answer": "Fairly",
+					"column": "3",
+					"count": 3
+				},
+				{
+					"question": "Debugging (`print`, error messages)",
+					"label": "Debugging",
+					"answer": "Very",
+					"column": "4",
+					"count": 2
+				},
+				{
+					"question": "Debugging (`print`, error messages)",
+					"label": "Debugging",
+					"answer": "Not sure what this means",
+					"column": "0",
+					"count": 0
+				},
+				{
+					"question": "Debugging (`print`, error messages)",
+					"label": "Debugging",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 0
+				}
+			]
+		},
+		{
+			"id": "language",
+			"title": "How GiC supported learning",
+			"question": "Think about the part of the workshop before AI was introduced.",
+			"description": "",
+			"kind": "ratings",
+			"total": 6,
+			"items": [
+				{
+					"question": "The small number of language features helped me focus on understanding programming concepts.",
+					"label": "Focus",
+					"answer": "Strongly disagree",
+					"column": "1",
+					"count": 0
+				},
+				{
+					"question": "The small number of language features helped me focus on understanding programming concepts.",
+					"label": "Focus",
+					"answer": "Disagree",
+					"column": "2",
+					"count": 0
+				},
+				{
+					"question": "The small number of language features helped me focus on understanding programming concepts.",
+					"label": "Focus",
+					"answer": "Agree",
+					"column": "3",
+					"count": 5
+				},
+				{
+					"question": "The small number of language features helped me focus on understanding programming concepts.",
+					"label": "Focus",
+					"answer": "Strongly agree",
+					"column": "4",
+					"count": 1
+				},
+				{
+					"question": "The small number of language features helped me focus on understanding programming concepts.",
+					"label": "Focus",
+					"answer": "Can't say",
+					"column": "0",
+					"count": 0
+				},
+				{
+					"question": "The small number of language features helped me focus on understanding programming concepts.",
+					"label": "Focus",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 0
+				},
+				{
+					"question": "GiC's limits stopped me from making something I wanted to make.",
+					"label": "Limits blocked ideas",
+					"answer": "Strongly disagree",
+					"column": "1",
+					"count": 1
+				},
+				{
+					"question": "GiC's limits stopped me from making something I wanted to make.",
+					"label": "Limits blocked ideas",
+					"answer": "Disagree",
+					"column": "2",
+					"count": 3
+				},
+				{
+					"question": "GiC's limits stopped me from making something I wanted to make.",
+					"label": "Limits blocked ideas",
+					"answer": "Agree",
+					"column": "3",
+					"count": 2
+				},
+				{
+					"question": "GiC's limits stopped me from making something I wanted to make.",
+					"label": "Limits blocked ideas",
+					"answer": "Strongly agree",
+					"column": "4",
+					"count": 0
+				},
+				{
+					"question": "GiC's limits stopped me from making something I wanted to make.",
+					"label": "Limits blocked ideas",
+					"answer": "Can't say",
+					"column": "0",
+					"count": 0
+				},
+				{
+					"question": "GiC's limits stopped me from making something I wanted to make.",
+					"label": "Limits blocked ideas",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 0
+				},
+				{
+					"question": "I could tell how changes in my code changed the image.",
+					"label": "Code → image",
+					"answer": "Strongly disagree",
+					"column": "1",
+					"count": 0
+				},
+				{
+					"question": "I could tell how changes in my code changed the image.",
+					"label": "Code → image",
+					"answer": "Disagree",
+					"column": "2",
+					"count": 0
+				},
+				{
+					"question": "I could tell how changes in my code changed the image.",
+					"label": "Code → image",
+					"answer": "Agree",
+					"column": "3",
+					"count": 4
+				},
+				{
+					"question": "I could tell how changes in my code changed the image.",
+					"label": "Code → image",
+					"answer": "Strongly agree",
+					"column": "4",
+					"count": 2
+				},
+				{
+					"question": "I could tell how changes in my code changed the image.",
+					"label": "Code → image",
+					"answer": "Can't say",
+					"column": "0",
+					"count": 0
+				},
+				{
+					"question": "I could tell how changes in my code changed the image.",
+					"label": "Code → image",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 0
+				},
+				{
+					"question": "Error messages helped me understand what went wrong.",
+					"label": "Error messages",
+					"answer": "Strongly disagree",
+					"column": "1",
+					"count": 0
+				},
+				{
+					"question": "Error messages helped me understand what went wrong.",
+					"label": "Error messages",
+					"answer": "Disagree",
+					"column": "2",
+					"count": 0
+				},
+				{
+					"question": "Error messages helped me understand what went wrong.",
+					"label": "Error messages",
+					"answer": "Agree",
+					"column": "3",
+					"count": 2
+				},
+				{
+					"question": "Error messages helped me understand what went wrong.",
+					"label": "Error messages",
+					"answer": "Strongly agree",
+					"column": "4",
+					"count": 4
+				},
+				{
+					"question": "Error messages helped me understand what went wrong.",
+					"label": "Error messages",
+					"answer": "Can't say",
+					"column": "0",
+					"count": 0
+				},
+				{
+					"question": "Error messages helped me understand what went wrong.",
+					"label": "Error messages",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 0
+				}
+			]
+		},
+		{
+			"id": "help-used",
+			"title": "Sources of help used",
+			"question": "Which kinds of help did you use at all?",
+			"description": "Multiple selections allowed: a person can appear in several bars. Unchecked boxes are not skipped answers.",
+			"kind": "bars",
+			"total": 6,
+			"items": [
+				{
+					"question": "GiC tutor (built-in agent/provided skill)",
+					"label": "GiC tutor (built-in agent/provided skill)",
+					"answer": "GiC tutor (built-in agent/provided skill)",
+					"column": "1",
+					"count": 3
+				},
+				{
+					"question": "External chat (ChatGPT, Claude.ai, …)",
+					"label": "External chat (ChatGPT, Claude.ai, …)",
+					"answer": "External chat (ChatGPT, Claude.ai, …)",
+					"column": "1",
+					"count": 4
+				},
+				{
+					"question": "Coding agent working on your files (opencode, Claude Code, Codex, …)",
+					"label": "Coding agent working on your files (opencode, Claude Code, Codex, …)",
+					"answer": "Coding agent working on your files (opencode, Claude Code, Codex, …)",
+					"column": "1",
+					"count": 1
+				},
+				{
+					"question": "Help from Fabian or other participants",
+					"label": "Help from Fabian or other participants",
+					"answer": "Help from Fabian or other participants",
+					"column": "1",
+					"count": 5
+				},
+				{
+					"question": "None",
+					"label": "None",
+					"answer": "None",
+					"column": "1",
+					"count": 0
+				},
+				{
+					"question": "No answer to this checkbox group",
+					"label": "Skipped group",
+					"answer": "Skipped group",
+					"column": "skipped",
+					"count": 0
+				}
+			]
+		},
+		{
+			"id": "main-help",
+			"title": "Most-used source of help",
+			"question": "Which help did you use most?",
+			"description": "",
+			"kind": "bars",
+			"total": 6,
+			"items": [
+				{
+					"question": "Which help did you use most?",
+					"label": "Which help did you use most?",
+					"answer": "GiC tutor (built-in agent/provided skill)",
+					"column": "tutor",
+					"count": 1
+				},
+				{
+					"question": "Which help did you use most?",
+					"label": "Which help did you use most?",
+					"answer": "External chat (ChatGPT, Claude.ai, …)",
+					"column": "chat",
+					"count": 3
+				},
+				{
+					"question": "Which help did you use most?",
+					"label": "Which help did you use most?",
+					"answer": "Coding agent working on your files (opencode, Claude Code, Codex, …)",
+					"column": "agent",
+					"count": 1
+				},
+				{
+					"question": "Which help did you use most?",
+					"label": "Which help did you use most?",
+					"answer": "Help from Fabian or other participants",
+					"column": "human",
+					"count": 1
+				},
+				{
+					"question": "Which help did you use most?",
+					"label": "Which help did you use most?",
+					"answer": "None",
+					"column": "none",
+					"count": 0
+				},
+				{
+					"question": "Which help did you use most?",
+					"label": "Which help did you use most?",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 0
+				}
+			]
+		},
+		{
+			"id": "help-experience",
+			"title": "Understanding and ownership when using help",
+			"question": "The following statements are about the help you chose in C2.",
+			"description": "",
+			"kind": "ratings",
+			"total": 6,
+			"items": [
+				{
+					"question": "It helped me understand why my code behaved the way it did.",
+					"label": "Understood why",
+					"answer": "Strongly disagree",
+					"column": "1",
+					"count": 0
+				},
+				{
+					"question": "It helped me understand why my code behaved the way it did.",
+					"label": "Understood why",
+					"answer": "Disagree",
+					"column": "2",
+					"count": 1
+				},
+				{
+					"question": "It helped me understand why my code behaved the way it did.",
+					"label": "Understood why",
+					"answer": "Agree",
+					"column": "3",
+					"count": 3
+				},
+				{
+					"question": "It helped me understand why my code behaved the way it did.",
+					"label": "Understood why",
+					"answer": "Strongly agree",
+					"column": "4",
+					"count": 2
+				},
+				{
+					"question": "It helped me understand why my code behaved the way it did.",
+					"label": "Understood why",
+					"answer": "Did not use",
+					"column": "0",
+					"count": 0
+				},
+				{
+					"question": "It helped me understand why my code behaved the way it did.",
+					"label": "Understood why",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 0
+				},
+				{
+					"question": "I did most of the thinking myself.",
+					"label": "Own thinking",
+					"answer": "Strongly disagree",
+					"column": "1",
+					"count": 0
+				},
+				{
+					"question": "I did most of the thinking myself.",
+					"label": "Own thinking",
+					"answer": "Disagree",
+					"column": "2",
+					"count": 2
+				},
+				{
+					"question": "I did most of the thinking myself.",
+					"label": "Own thinking",
+					"answer": "Agree",
+					"column": "3",
+					"count": 3
+				},
+				{
+					"question": "I did most of the thinking myself.",
+					"label": "Own thinking",
+					"answer": "Strongly agree",
+					"column": "4",
+					"count": 1
+				},
+				{
+					"question": "I did most of the thinking myself.",
+					"label": "Own thinking",
+					"answer": "Did not use",
+					"column": "0",
+					"count": 0
+				},
+				{
+					"question": "I did most of the thinking myself.",
+					"label": "Own thinking",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 0
+				},
+				{
+					"question": "I accepted suggestions I did not fully understand.",
+					"label": "Accepted unclear advice",
+					"answer": "Strongly disagree",
+					"column": "1",
+					"count": 0
+				},
+				{
+					"question": "I accepted suggestions I did not fully understand.",
+					"label": "Accepted unclear advice",
+					"answer": "Disagree",
+					"column": "2",
+					"count": 2
+				},
+				{
+					"question": "I accepted suggestions I did not fully understand.",
+					"label": "Accepted unclear advice",
+					"answer": "Agree",
+					"column": "3",
+					"count": 3
+				},
+				{
+					"question": "I accepted suggestions I did not fully understand.",
+					"label": "Accepted unclear advice",
+					"answer": "Strongly agree",
+					"column": "4",
+					"count": 1
+				},
+				{
+					"question": "I accepted suggestions I did not fully understand.",
+					"label": "Accepted unclear advice",
+					"answer": "Did not use",
+					"column": "0",
+					"count": 0
+				},
+				{
+					"question": "I accepted suggestions I did not fully understand.",
+					"label": "Accepted unclear advice",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 0
+				},
+				{
+					"question": "I could explain my final code to someone else.",
+					"label": "Can explain code",
+					"answer": "Strongly disagree",
+					"column": "1",
+					"count": 0
+				},
+				{
+					"question": "I could explain my final code to someone else.",
+					"label": "Can explain code",
+					"answer": "Disagree",
+					"column": "2",
+					"count": 0
+				},
+				{
+					"question": "I could explain my final code to someone else.",
+					"label": "Can explain code",
+					"answer": "Agree",
+					"column": "3",
+					"count": 5
+				},
+				{
+					"question": "I could explain my final code to someone else.",
+					"label": "Can explain code",
+					"answer": "Strongly agree",
+					"column": "4",
+					"count": 1
+				},
+				{
+					"question": "I could explain my final code to someone else.",
+					"label": "Can explain code",
+					"answer": "Did not use",
+					"column": "0",
+					"count": 0
+				},
+				{
+					"question": "I could explain my final code to someone else.",
+					"label": "Can explain code",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 0
+				},
+				{
+					"question": "Compared to the part without AI, I learned more.",
+					"label": "Learned more with AI",
+					"answer": "Strongly disagree",
+					"column": "1",
+					"count": 1
+				},
+				{
+					"question": "Compared to the part without AI, I learned more.",
+					"label": "Learned more with AI",
+					"answer": "Disagree",
+					"column": "2",
+					"count": 1
+				},
+				{
+					"question": "Compared to the part without AI, I learned more.",
+					"label": "Learned more with AI",
+					"answer": "Agree",
+					"column": "3",
+					"count": 3
+				},
+				{
+					"question": "Compared to the part without AI, I learned more.",
+					"label": "Learned more with AI",
+					"answer": "Strongly agree",
+					"column": "4",
+					"count": 1
+				},
+				{
+					"question": "Compared to the part without AI, I learned more.",
+					"label": "Learned more with AI",
+					"answer": "Did not use",
+					"column": "0",
+					"count": 0
+				},
+				{
+					"question": "Compared to the part without AI, I learned more.",
+					"label": "Learned more with AI",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 0
+				}
+			]
+		},
+		{
+			"id": "ai-use",
+			"title": "What people used AI for",
+			"question": "During this workshop, what did you use AI help for?",
+			"description": "Multiple selections allowed: a person can appear in several bars. Unchecked boxes are not skipped answers.",
+			"kind": "bars",
+			"total": 6,
+			"items": [
+				{
+					"question": "Get a hint about what to try next",
+					"label": "Get a hint about what to try next",
+					"answer": "Get a hint about what to try next",
+					"column": "1",
+					"count": 3
+				},
+				{
+					"question": "Understand a programming concept or existing code",
+					"label": "Understand a programming concept or existing code",
+					"answer": "Understand a programming concept or existing code",
+					"column": "1",
+					"count": 3
+				},
+				{
+					"question": "Understand or fix an error",
+					"label": "Understand or fix an error",
+					"answer": "Understand or fix an error",
+					"column": "1",
+					"count": 4
+				},
+				{
+					"question": "Generate code",
+					"label": "Generate code",
+					"answer": "Generate code",
+					"column": "1",
+					"count": 2
+				},
+				{
+					"question": "Change or extend existing code",
+					"label": "Change or extend existing code",
+					"answer": "Change or extend existing code",
+					"column": "1",
+					"count": 2
+				},
+				{
+					"question": "Explore different visual ideas or approaches",
+					"label": "Explore different visual ideas or approaches",
+					"answer": "Explore different visual ideas or approaches",
+					"column": "1",
+					"count": 1
+				},
+				{
+					"question": "Something else",
+					"label": "Something else",
+					"answer": "Something else",
+					"column": "1",
+					"count": 0
+				},
+				{
+					"question": "No answer to this checkbox group",
+					"label": "Skipped group",
+					"answer": "Skipped group",
+					"column": "skipped",
+					"count": 0
+				}
+			]
+		},
+		{
+			"id": "ai-speed",
+			"title": "Did AI help people progress faster?",
+			"question": "Using AI helped me make progress on my sketch more quickly.",
+			"description": "",
+			"kind": "ratings",
+			"total": 6,
+			"items": [
+				{
+					"question": "Using AI helped me make progress on my sketch more quickly.",
+					"label": "Faster progress",
+					"answer": "Strongly disagree",
+					"column": "1",
+					"count": 0
+				},
+				{
+					"question": "Using AI helped me make progress on my sketch more quickly.",
+					"label": "Faster progress",
+					"answer": "Disagree",
+					"column": "2",
+					"count": 0
+				},
+				{
+					"question": "Using AI helped me make progress on my sketch more quickly.",
+					"label": "Faster progress",
+					"answer": "Agree",
+					"column": "3",
+					"count": 2
+				},
+				{
+					"question": "Using AI helped me make progress on my sketch more quickly.",
+					"label": "Faster progress",
+					"answer": "Strongly agree",
+					"column": "4",
+					"count": 4
+				},
+				{
+					"question": "Using AI helped me make progress on my sketch more quickly.",
+					"label": "Faster progress",
+					"answer": "Can't say / did not use AI",
+					"column": "0",
+					"count": 0
+				},
+				{
+					"question": "Using AI helped me make progress on my sketch more quickly.",
+					"label": "Faster progress",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 0
+				}
+			]
+		},
+		{
+			"id": "pace",
+			"title": "Workshop pace",
+			"question": "The pace of the workshop was…",
+			"description": "",
+			"kind": "bars",
+			"total": 6,
+			"items": [
+				{
+					"question": "The pace of the workshop was…",
+					"label": "The pace of the workshop was…",
+					"answer": "Too slow",
+					"column": "1",
+					"count": 0
+				},
+				{
+					"question": "The pace of the workshop was…",
+					"label": "The pace of the workshop was…",
+					"answer": "Slightly slow",
+					"column": "2",
+					"count": 0
+				},
+				{
+					"question": "The pace of the workshop was…",
+					"label": "The pace of the workshop was…",
+					"answer": "About right",
+					"column": "3",
+					"count": 5
+				},
+				{
+					"question": "The pace of the workshop was…",
+					"label": "The pace of the workshop was…",
+					"answer": "Slightly fast",
+					"column": "4",
+					"count": 1
+				},
+				{
+					"question": "The pace of the workshop was…",
+					"label": "The pace of the workshop was…",
+					"answer": "Too fast",
+					"column": "5",
+					"count": 0
+				},
+				{
+					"question": "The pace of the workshop was…",
+					"label": "The pace of the workshop was…",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 0
+				}
+			]
+		},
+		{
+			"id": "workshop",
+			"title": "Workshop and tooling",
+			"question": "The explanations were clear. I had enough time to practise. The GiC editor worked without major problems. The documentation and examples helped me.",
+			"description": "",
+			"kind": "ratings",
+			"total": 6,
+			"items": [
+				{
+					"question": "The explanations were clear.",
+					"label": "Clear explanations",
+					"answer": "Strongly disagree",
+					"column": "1",
+					"count": 0
+				},
+				{
+					"question": "The explanations were clear.",
+					"label": "Clear explanations",
+					"answer": "Disagree",
+					"column": "2",
+					"count": 0
+				},
+				{
+					"question": "The explanations were clear.",
+					"label": "Clear explanations",
+					"answer": "Agree",
+					"column": "3",
+					"count": 3
+				},
+				{
+					"question": "The explanations were clear.",
+					"label": "Clear explanations",
+					"answer": "Strongly agree",
+					"column": "4",
+					"count": 1
+				},
+				{
+					"question": "The explanations were clear.",
+					"label": "Clear explanations",
+					"answer": "Can't say",
+					"column": "0",
+					"count": 1
+				},
+				{
+					"question": "The explanations were clear.",
+					"label": "Clear explanations",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 1
+				},
+				{
+					"question": "I had enough time to practise.",
+					"label": "Enough practice time",
+					"answer": "Strongly disagree",
+					"column": "1",
+					"count": 0
+				},
+				{
+					"question": "I had enough time to practise.",
+					"label": "Enough practice time",
+					"answer": "Disagree",
+					"column": "2",
+					"count": 1
+				},
+				{
+					"question": "I had enough time to practise.",
+					"label": "Enough practice time",
+					"answer": "Agree",
+					"column": "3",
+					"count": 3
+				},
+				{
+					"question": "I had enough time to practise.",
+					"label": "Enough practice time",
+					"answer": "Strongly agree",
+					"column": "4",
+					"count": 1
+				},
+				{
+					"question": "I had enough time to practise.",
+					"label": "Enough practice time",
+					"answer": "Can't say",
+					"column": "0",
+					"count": 0
+				},
+				{
+					"question": "I had enough time to practise.",
+					"label": "Enough practice time",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 1
+				},
+				{
+					"question": "The GiC editor worked without major problems.",
+					"label": "Editor reliability",
+					"answer": "Strongly disagree",
+					"column": "1",
+					"count": 0
+				},
+				{
+					"question": "The GiC editor worked without major problems.",
+					"label": "Editor reliability",
+					"answer": "Disagree",
+					"column": "2",
+					"count": 0
+				},
+				{
+					"question": "The GiC editor worked without major problems.",
+					"label": "Editor reliability",
+					"answer": "Agree",
+					"column": "3",
+					"count": 1
+				},
+				{
+					"question": "The GiC editor worked without major problems.",
+					"label": "Editor reliability",
+					"answer": "Strongly agree",
+					"column": "4",
+					"count": 4
+				},
+				{
+					"question": "The GiC editor worked without major problems.",
+					"label": "Editor reliability",
+					"answer": "Can't say",
+					"column": "0",
+					"count": 0
+				},
+				{
+					"question": "The GiC editor worked without major problems.",
+					"label": "Editor reliability",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 1
+				},
+				{
+					"question": "The documentation and examples helped me.",
+					"label": "Docs and examples",
+					"answer": "Strongly disagree",
+					"column": "1",
+					"count": 0
+				},
+				{
+					"question": "The documentation and examples helped me.",
+					"label": "Docs and examples",
+					"answer": "Disagree",
+					"column": "2",
+					"count": 0
+				},
+				{
+					"question": "The documentation and examples helped me.",
+					"label": "Docs and examples",
+					"answer": "Agree",
+					"column": "3",
+					"count": 3
+				},
+				{
+					"question": "The documentation and examples helped me.",
+					"label": "Docs and examples",
+					"answer": "Strongly agree",
+					"column": "4",
+					"count": 2
+				},
+				{
+					"question": "The documentation and examples helped me.",
+					"label": "Docs and examples",
+					"answer": "Can't say",
+					"column": "0",
+					"count": 0
+				},
+				{
+					"question": "The documentation and examples helped me.",
+					"label": "Docs and examples",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 1
+				}
+			]
+		},
+		{
+			"id": "continue",
+			"title": "Plans to continue programming",
+			"question": "Do you plan to keep programming after this workshop?",
+			"description": "",
+			"kind": "bars",
+			"total": 6,
+			"items": [
+				{
+					"question": "Do you plan to keep programming after this workshop?",
+					"label": "Do you plan to keep programming after this workshop?",
+					"answer": "No",
+					"column": "no",
+					"count": 0
+				},
+				{
+					"question": "Do you plan to keep programming after this workshop?",
+					"label": "Do you plan to keep programming after this workshop?",
+					"answer": "Maybe",
+					"column": "maybe",
+					"count": 3
+				},
+				{
+					"question": "Do you plan to keep programming after this workshop?",
+					"label": "Do you plan to keep programming after this workshop?",
+					"answer": "Yes, with GiC",
+					"column": "yes_gic",
+					"count": 2
+				},
+				{
+					"question": "Do you plan to keep programming after this workshop?",
+					"label": "Do you plan to keep programming after this workshop?",
+					"answer": "Yes, with another language or tool",
+					"column": "yes_other",
+					"count": 1
+				},
+				{
+					"question": "Do you plan to keep programming after this workshop?",
+					"label": "Do you plan to keep programming after this workshop?",
+					"answer": "Skipped",
+					"column": "skipped",
+					"count": 0
+				}
+			]
+		}
+	]
+}
