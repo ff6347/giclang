@@ -1,0 +1,40 @@
+//CC BY NC-SA 4.0 Kim Oanh Pham
+background("beige");
+stroke("saddlebrown");
+strokeWidth(4);
+repeat(groesse, 6, 48, 2) {
+	if (groesse % 4 == 0) {
+		stroke("saddlebrown");
+	} else {
+		stroke("peru");
+	}
+	if (groesse == 42) {
+		strokeWidth(5);
+	} else {
+		strokeWidth(3);
+	}
+	repeat(winkel, 0, 360, 2) {
+		let radius = groesse + sin(winkel * 2) * 2 + sin(winkel * 5 + groesse * 2) * 2;
+		let x = 50 + cos(winkel) * radius;
+		let y = 50 + sin(winkel) * radius;
+		point(x, y);
+	}
+}
+fill("saddlebrown");
+//line(x1,y1,x2,y2); 1= begin, 2= ende
+stroke("#4A2412");
+strokeWidth(2);
+fill("brown");
+line(42, 9, 44, 23);
+line(44, 23, 47, 36);
+line(88, 28, 76, 38);
+line(76, 38, 65, 45);
+line(94, 52, 78, 52);
+line(78, 52, 68, 49);
+line(75, 87, 69, 73);
+line(69, 73, 63, 65);
+line(25, 87, 34, 73);
+line(34, 73, 43, 64);
+line(7, 45, 22, 47);
+line(22, 47, 33, 49);
+//Die Inspiration für dieses Projekt entstand durch die Erinnerung an einen Ausflug in der Grundschule, bei dem verschiedene Baumstämme im Wald betrachtet wurden. Besonders interessant waren die unterschiedlichen Jahresringe, da jeder Baum eine eigene, einzigarte Struktur aufweist. Durch die Unterschiedlichen Kreise und Formen entsteht ein interessantes und einzigartiges Muster. Gleichzeitig erschien das Motiv für einen ersten Versuch gut umsetzbar.

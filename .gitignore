@@ -157,3 +157,4 @@ vite.config.ts.timestamp-*
 apps/desktop/src-tauri/gen/
 apps/desktop/src-tauri/target/
 .envrc
+apps/blog/src/pages/feedback.mdx

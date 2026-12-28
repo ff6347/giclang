@@ -37,8 +37,12 @@
 		"@giclang/content": "workspace:^",
 		"@giclang/runtime": "workspace:^",
 		"@giclang/styles": "workspace:^",
+		"@observablehq/plot": "0.6.17",
 		"astro": "7.4.2",
 		"pixelarticons": "2.4.2",
 		"sharp": "0.35.0"
+	},
+	"devDependencies": {
+		"@types/node": "26.6.5"
 	}
 }

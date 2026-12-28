@@ -137,6 +137,29 @@ did with it, and its effect on understanding. Do not pool these as identical pro
 C3 still concerns the main source of help selected in C2, which may be human;
 C4–C6 explicitly concern AI.
 
+## Publish chart aggregates
+
+Raw response CSVs stay in the ignored `apps/feedback/data/` directory. To refresh
+the blog's public chart snapshot, run this explicitly from the repository root:
+
+```sh
+pnpm --filter @giclang/feedback export:charts \
+  data/responses.csv ../blog/src/data/workshop-feedback.json
+```
+
+The paths are relative to `apps/feedback`. The export validates the coded answer
+columns and writes only chart labels, option counts, skipped-answer counts, and
+submission totals. It excludes respondent IDs, submission dates, form versions,
+consent records, free-text answers, and wishes. Invalid coded data aborts the
+export without replacing an existing snapshot.
+
+Review `apps/blog/src/data/workshop-feedback.json` before publishing it. The blog
+build reads this snapshot, not the CSV or feedback application source. Further
+responses do not change the published charts until the snapshot is explicitly
+regenerated. Counts for a small workshop sample are still public survey data;
+review them before committing or deploying, even though no respondent records
+are included.
+
 ## 5. Back up consistently
 
 Use SQLite's backup API or `VACUUM INTO`, not a live raw-file copy. For example,

@@ -6,6 +6,7 @@
 	"scripts": {
 		"dev": "node --watch --watch-path=src --watch-path=views --watch-path=public src/main.ts --development",
 		"start": "node src/main.ts",
+		"export:charts": "node src/export-charts.ts",
 		"test": "node --test src/tests/*.test.ts",
 		"typecheck": "tsc -p tsconfig.json"
 	},
@@ -13,11 +14,13 @@
 		"@giclang/styles": "workspace:^",
 		"@hono/node-server": "2.1.4",
 		"csv-stringify": "6.9.0",
+		"d3-dsv": "3.0.1",
 		"ejs": "7.0.1",
 		"hono": "4.13.13",
 		"zod": "4.6.6"
 	},
 	"devDependencies": {
+		"@types/d3-dsv": "3.0.7",
 		"@types/ejs": "3.1.5"
 	}
 }
