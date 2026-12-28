@@ -1,0 +1,42 @@
+---
+title: "Feedback from the Workshop at FHP"
+description: ""
+pubDate: "Oct 26 2026"
+heroImage: "../../assets/images/polar-coordinates.png"
+author: "Fabian Morón Zirfas"
+chartIds:
+  [
+    "experience",
+    "prior-ai",
+    "ai-attitude",
+    "confidence",
+    "language",
+    "help-used",
+    "main-help",
+    "help-experience",
+    "ai-use",
+    "ai-speed",
+    "pace",
+    "workshop",
+    "continue",
+  ]
+---
+
+import FeedbackChart from "../../components/feedback/feedback-chart.astro";
+
+## Resumé
+
+This is a small number of responses the participants but I'd still like to summarize and draw some conclusions from the data.
+
+1. Participants had nearly no programming experience and did not vibe code before.
+2. They are generally leaning towards a positive attitude towards AI.
+3. Functions are the hardest part of programming in for beginners (since the language has no arrays and objects yet). This alignes with my expirience from other workshops.
+4. The idea of a reduced small language with its own environment helped to focus on learning the basics.
+5. The provided skill seems to be helpful.
+6. Participants used the online environment. This forced them to use an external AI for assistance. Having this built into the app could have been helpful and even would have enforced the usage of the skill.
+7. Using AI allowed faster progress in the sketches. This is also what I observed. Without AI assitance students did not get that far in previous workshops.
+
+{frontmatter.chartIds.map((chart) => (
+
+  <FeedbackChart chart={chart} />
+))}
